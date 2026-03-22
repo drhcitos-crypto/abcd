@@ -1,0 +1,47 @@
+[
+  {
+    "source": "FIBA Basketball",
+    "competition": "FIBA Olympic Qualifying Tournament 2024",
+    "published_date": "2024-07-02",
+    "season_year": 2024,
+    "priority": 1,
+    "url": "https://www.youtube.com/watch?v=oFYENJWvVzE",
+    "title": "Georgia v Latvia | Full Basketball Game | FIBA Olympic Qualifying Tournament 2024 - Latvia"
+  },
+  {
+    "source": "FIBA Basketball",
+    "competition": "FIBA Basketball World Cup 2023",
+    "published_date": "2023-09-25",
+    "season_year": 2023,
+    "priority": 1,
+    "url": "https://www.youtube.com/watch?v=sJfMDvJJX0w",
+    "title": "USA vs Jordan | Full Basketball Game | FIBA Basketball World Cup 2023"
+  },
+  {
+    "source": "FIBA Basketball",
+    "competition": "FIBA Women's Basketball World Cup 2022",
+    "published_date": "2022-09-25",
+    "season_year": 2022,
+    "priority": 1,
+    "url": "https://www.youtube.com/watch?v=Pz5qzsyW7N4",
+    "title": "Korea v USA | Full Basketball Game | FIBA Women's Basketball World Cup 2022"
+  },
+  {
+    "source": "FIBA Basketball",
+    "competition": "FIBA AmeriCup 2022",
+    "published_date": "2022-09-05",
+    "season_year": 2022,
+    "priority": 1,
+    "url": "https://www.youtube.com/watch?v=CBilC_s0lrg",
+    "title": "Panama v USA | Full Basketball Game | FIBA AmeriCup 2022"
+  },
+  {
+    "source": "FIBA Basketball",
+    "competition": "FIBA AmeriCup 2022",
+    "published_date": "2022-09-04",
+    "season_year": 2022,
+    "priority": 1,
+    "url": "https://www.youtube.com/watch?v=DrO7RQ8DeY8",
+    "title": "Dominican Republic v Virgin Islands | Full Basketball Game | FIBA AmeriCup 2022"
+  }
+]
